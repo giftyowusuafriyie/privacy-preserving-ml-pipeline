@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# privacy-preserving-ml-pipeline
-=======
 # Privacy-Preserving ML Pipeline
 
 A modular Python repository comparing a baseline retail churn classifier against privacy-preserving configurations using direct PII removal, quasi-identifier bucketing, `k`-anonymity checks, and calibrated Laplace noise—paired with regional fairness auditing and automated unit tests.
